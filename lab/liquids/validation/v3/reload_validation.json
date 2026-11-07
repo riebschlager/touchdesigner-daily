@@ -1,0 +1,17 @@
+{
+  "build": "2025.33230",
+  "checks": {
+    "loaded demo source binding is relative": true,
+    "loaded demo contains no external movie dependency": true,
+    "loaded demo starts with empty fluid history": true,
+    "loaded standalone starts empty": true,
+    "loaded standalone has nine outputs": true,
+    "loaded demo source produces alpha": true,
+    "loaded demo produces pigment and velocity": true,
+    "loaded demo retains high resolution display": true,
+    "loaded demo step callback works": true,
+    "loaded demo reset callback works": true,
+    "loaded standalone accepts external RGBA": true,
+    "both loaded components are error free": true
+  }
+}

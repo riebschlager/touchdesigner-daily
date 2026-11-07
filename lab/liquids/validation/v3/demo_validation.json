@@ -1,0 +1,21 @@
+{
+  "build": "2025.33230",
+  "component": "/project1/fluid_v3_release/fluid_movie_demo_v3",
+  "checks": {
+    "procedural figure changes pose": true,
+    "procedural figure has clear background": true,
+    "animated figure releases pigment": true,
+    "animated figure drives velocity": true,
+    "demo pause holds source and fluid": true,
+    "demo step advances playback": true,
+    "demo reset clears all fields": true,
+    "movie source is selected": true,
+    "movie decodes transparent alpha": true,
+    "movie frames change": true,
+    "movie info supplies playback marker": true,
+    "movie loop resets motion history": true,
+    "decoded movie drives dye and flow": true,
+    "external TOP override takes precedence": true,
+    "demo operators have no errors": true
+  }
+}

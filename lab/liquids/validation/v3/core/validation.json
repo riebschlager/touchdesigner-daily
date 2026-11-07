@@ -1,0 +1,35 @@
+{
+  "build": "2025.33230",
+  "component": "/project1/fluid_v3_development3/fluid_solver_v3",
+  "checks": {
+    "reset is empty": true,
+    "scalar source injects color": true,
+    "projection reduces divergence": true,
+    "closed wall normal velocity": true,
+    "pause holds state": true,
+    "finite evolving state": true,
+    "sample sources and RGB": true,
+    "separate RGB broadcasts": true,
+    "numbered sources and shared RGB": true,
+    "missing Y rejected": true,
+    "emit off is empty": true,
+    "transport fixture contains nonzero dye": true,
+    "MacCormack remains bounded": true,
+    "transparent output finite": true,
+    "periodic solver finite": true,
+    "rectangular resize": true,
+    "all shaders error free": true,
+    "viscosity and semi-Lagrangian finite": true,
+    "pixel coordinates": true,
+    "motion stirs fluid": true,
+    "teleport suppresses motion impulse": true,
+    "frame clock advances one tick": true,
+    "real-time catch-up is bounded": true,
+    "component has no operator errors": true
+  },
+  "metrics": {
+    "projection_rms_before": 0.016744103282690048,
+    "projection_rms_after": 0.00031841557938605547,
+    "dye_density_max": 1.156988501548767
+  }
+}

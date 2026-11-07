@@ -1,0 +1,30 @@
+{
+  "build": "2025.33230",
+  "platform": "macOS",
+  "checks": {
+    "media_validation.json": 52,
+    "demo_validation.json": 15,
+    "reload_validation.json": 12,
+    "core/validation.json": 24
+  },
+  "total_passed": 103,
+  "sha256": {
+    "README_V3.md": "ad739f98d20bb9a85542f9683ef41eee8d2e2a83a5ce02dfd0f5d4bff05df56d",
+    "create_fluid_solver_v3.py": "b1f5083154b18cf1c5902e13e8f15007cc28b54178b3f0e4dd4f89e39d43c779",
+    "create_fluid_movie_demo_v3.py": "70ebed7f3c6f61555af5d601e652943b53133f3c0e791f9e09f0b129af56538c",
+    "fluid_solver_v3.tox": "da203ab751f6081a00f5ae03adb966459cabbf1e9cc2511947a3cde3f618d864",
+    "fluid_movie_demo_v3.tox": "43ddeaf58c80447366358a1a7fec06e025c0bad55ca165b86ec402ee99c5554c",
+    "validation/v3/README.md": "0d432c47eae3def0baca6dfa2846b85af04a269f07b1f7a49c279b371fc62028",
+    "validation/v3/validate_media_td.py": "d3b840235b0584c6b04528bbfa21761276c03aa8fc2f4a538f3e052d5cf08af7",
+    "validation/v3/validate_demo_td.py": "b54a9a6f413b8b697e39f1acc59b74c39b22fe5544aa62eb26c8eed9bc2a791b",
+    "validation/v3/validate_reload_td.py": "846a08b4b16b1446d75edba5d6602b38844edfef6fbaa72701d748b46759ce30",
+    "validation/v3/core_validate_td.py": "810868b8e35c76e2bf00729dbf98adf5b403a99d574220afe8c9b90a5cad915f",
+    "validation/v3/media_validation.json": "8eb1361941a1973f9985e9993eb0b30b0f8fe9abdedc44acdd287cc8667cecd4",
+    "validation/v3/demo_validation.json": "f87f7624f4cd3fd0759b8b3894f1bdba9fa957ea223f30390731ee5f640a2c38",
+    "validation/v3/reload_validation.json": "b3fb682495ff5a278c6a9e9eabad778791ebc7647a048a74a883caa35a192797",
+    "validation/v3/preview.png": "c259176a7faff4188b0d5b6b98cd81ce7cf31d6aca88b06b3127b19b62d47547",
+    "validation/v3/source.png": "04e34ca263cd3e2fd44428f55014f33ff5e830e7150781a552f763088f6e3b53",
+    "validation/v3/core/validation.json": "b6acbb55a2e7be6df1c6efe80dcc631dc143df73d46d56ca5b87ba20de0c3dfa",
+    "validation/v3/fixtures/character_alpha.mov": "2efbd574591dbcc6bd466a172847b905125697829cf5ced46b4face666aa990c"
+  }
+}
